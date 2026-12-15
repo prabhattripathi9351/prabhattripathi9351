@@ -12,6 +12,18 @@
   </a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="about-light.svg">
+  <img src="about-dark.svg" alt="About Prabhat as a git log" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="stack-light.svg">
+  <img src="stack-dark.svg" alt="Tech stack" width="100%">
+</picture>
+
 <p align="center">
   🖥️ <code><b>Backend Architecture</b></code> • 🤖 <code><b>AI Agent Systems</b></code> • 📊 <code><b>Data Analysis</b></code>
 </p>
