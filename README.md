@@ -4,6 +4,16 @@
   <img src="header-dark.svg" alt="Prabhat Tripathi, AI Developer who builds real-world AI products, Kota, India" width="100%">
 </picture>
 
+ <br><br>
+  <a href="mailto:prabhattripathi9351@gmail.com"><img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-EA4335?style=flat&logo=gmail&logoColor=white&labelColor=555555" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LINKEDIN-PRABHAT%20TRIPATHI-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=555555" alt="LinkedIn" /></a>
+  <a href="https://github.com/prabhattripathi9351"><img src="https://img.shields.io/badge/GITHUB-PRABHATTRIPATHI9351-181717?style=flat&logo=github&logoColor=white&labelColor=555555" alt="GitHub" /></a>
+  <br>
+  <a href="https://www.instagram.com/prabhattripathi9351/"><img src="https://img.shields.io/badge/INSTAGRAM-PRABHATTRIPATHI9351-E4405F?style=flat&logo=instagram&logoColor=white&labelColor=555555" alt="Instagram" /></a>
+  <a href="https://leetcode.com/u/Prabhat_09/"><img src="https://img.shields.io/badge/LEETCODE-PRABHAT__09-FFA116?style=flat&logo=leetcode&logoColor=white&labelColor=555555" alt="LeetCode" /></a>
+  <a href="https://about-prabhat-tripathi.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT%20SITE-0EA5E9?style=flat&logo=vercel&logoColor=white&labelColor=555555" alt="Portfolio" /></a>
+  <br><br>
+
 
 
 <p align="center">
