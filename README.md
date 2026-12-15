@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
+  <img src="profile/cards/header-dark.svg" alt="Prabhat Tripathi, AI Developer who builds real-world AI products, Kota, India" width="100%">
+</picture>
 <p align="center">
 <pre align="center">
 <img width="1124" height="263" alt="image" src="https://github.com/user-attachments/assets/d787dab6-9b22-4645-810a-05e1cbce78fe" />
