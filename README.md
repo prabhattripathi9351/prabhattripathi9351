@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
-  <img src="profile/cards/header-dark.svg" alt="Prabhat Tripathi, AI Developer who builds real-world AI products, Kota, India" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="header-light.svg">
+  <img src="header-dark.svg" alt="Prabhat Tripathi, AI Developer who builds real-world AI products, Kota, India" width="100%">
 </picture>
 <p align="center">
 <pre align="center">
