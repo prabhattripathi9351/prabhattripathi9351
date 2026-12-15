@@ -34,6 +34,16 @@
 
 ---
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=prabhattripathi9351&label=Profile%20Views&color=555555&style=flat" alt="Profile Views" />
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Aprabhattripathi9351">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3Aprabhattripathi9351%2Btype%3Apr&query=%24.total_count&label=Pull%20Requests&logo=github&labelColor=555555&color=2B5B84" alt="Pull Requests" />
+  </a>
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aprabhattripathi9351">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%3Aprabhattripathi9351%2Btype%3Apr%2Bis%3Amerged&query=%24.total_count&label=Merged%20PRs&logo=github&labelColor=555555&color=2EA44F" alt="Merged PRs" />
+  </a>
+</p>
+
 ---
 
 
