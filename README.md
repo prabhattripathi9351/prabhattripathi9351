@@ -44,6 +44,40 @@
   <i>"Building scalable, intelligent systems that solve real-world problems."</i>
 </p>
 
+
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=32&duration=1&pause=1000&color=0EA5E9&center=true&vCenter=true&width=300&height=60&lines=PROJECTS" alt="Projects" />
+</div>
+
+### 🧠 AI / LLM / NLP / RAG
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [**Briefly AI**](https://github.com/prabhattripathi9351/Briefly-AI) | LoRA fine-tuned FLAN-T5 for dialogue summarization and English→German/French translation. Live on Hugging Face Spaces. | <code>Python</code> <code>FLAN-T5</code> <code>LoRA</code> <code>Transformers</code> <code>Gradio</code> |
+| [**SentimentRAG**](https://github.com/prabhattripathi9351/SentimentRAG) | Lead-call intelligence: audio → transcript → speaker separation → multilingual sentiment → summary, plus a brochure-based RAG chatbot. | <code>Python</code> <code>WhisperX</code> <code>Diarization</code> <code>ChromaDB</code> <code>OCR</code> <code>RAG</code> |
+| [**BrandGuard AI**](https://github.com/prabhattripathi9351/BrandGuard-AI) | Brand-governance platform that checks content against approved guidelines before publishing. National Finalist, CodeNexus India 2026 (Team InCode). | <code>Next.js</code> <code>FastAPI</code> <code>RAG</code> <code>Supabase</code> <code>Tesseract OCR</code> |
+| [**VoiceGuard AI**](https://github.com/prabhattripathi9351/VoiceGuard-AI) | Detects fraud and AI-cloned voices in real time. 1st position, SIH Internal Hackathon. | <code>Python</code> <code>Deep Learning</code> <code>Audio AI</code> |
+
+### 👁️ Computer Vision & Automation
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [**GeoFace Attend**](https://github.com/prabhattripathi9351/GeoFace-Attend) | Telegram bot: send a class group photo, it recognises students by face and generates the attendance Excel sheet. Deployed live. | <code>Python</code> <code>Telegram Bot API</code> <code>face_recognition</code> <code>Supabase</code> <code>Flask</code> <code>Render</code> |
+
+### 🩺 Machine Learning & Healthcare
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [**COPD Care AI (PulmoTech)**](https://github.com/prabhattripathi9351/COPD-Care-AI) | Early COPD risk detection platform with a Random Forest model, Firebase login, diet plans, nearest-pulmonologist map and a WhatsApp assistant. | <code>Flask</code> <code>Scikit-learn</code> <code>Firebase</code> <code>Leaflet.js</code> <code>Render</code> |
+
+### 🛠️ MCP, Tools & DSA
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [**LeetCode MCP Assistant**](https://github.com/prabhattripathi9351/leetcode-mcp-assistant) | Personal MCP server that lets Claude Desktop search my LeetCode solutions by topic and fetch code in plain language. | <code>Python</code> <code>MCP</code> <code>GitHub REST API</code> <code>GraphQL</code> |
+| [**Daily LeetCode**](https://github.com/prabhattripathi9351/Daily_leet_code) | My daily LeetCode solutions repo (323+ problems solved). | <code>Python</code> <code>DSA</code> <code>Algorithms</code> |
+
 ---
 
 <p align="center">
