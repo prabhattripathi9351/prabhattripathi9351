@@ -78,7 +78,7 @@
   <br><br>
   📍 Kota, India
   <br><br>
-  <h3>💡 "Consistency Builds Excellence."</h3>
-  <p>🚀 Building real-world AI products through continuous learning and practical implementation.</p>
+  <h3>💡 "Consistency Creates Mastery."</h3>
+  <p>🚀 Engineering scalable AI solutions that bridge the gap between ideas and real-world impact.</p>
 </div>
 
