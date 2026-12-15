@@ -53,12 +53,3 @@
   <img alt="github-snake" src="https://raw.githubusercontent.com/prabhattripathi9351/prabhattripathi9351/main/.github/assets/snake.svg" />
 </picture>
 
-### 👤 About Me
-```json
-{
-  "name": "Prabhat Tripathi",
-  "role": "B.Tech CSE Student",
-  "location": "Kota, Rajasthan, India",
-  "interests": ["Backend Development", "Data Analysis", "Machine Learning"],
-  "currently_learning": ["Data Structures & Algorithms", "System Design"]
-}
