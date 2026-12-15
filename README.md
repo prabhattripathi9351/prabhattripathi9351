@@ -55,6 +55,16 @@
 </p>
 
 ---
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prabhattripathi9351/prabhattripathi9351/main/.github/assets/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prabhattripathi9351/prabhattripathi9351/main/.github/assets/snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/prabhattripathi9351/prabhattripathi9351/main/.github/assets/snake.svg" />
+</picture>
+
+
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=32&duration=1&pause=1000&color=0EA5E9&center=true&vCenter=true&width=480&height=60&lines=CONNECT+WITH+ME" alt="Connect with me" />
   <br><br>
@@ -71,11 +81,4 @@
   <h3>💡 "Consistency Builds Excellence."</h3>
   <p>🚀 Building real-world AI products through continuous learning and practical implementation.</p>
 </div>
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prabhattripathi9351/prabhattripathi9351/main/.github/assets/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prabhattripathi9351/prabhattripathi9351/main/.github/assets/snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/prabhattripathi9351/prabhattripathi9351/main/.github/assets/snake.svg" />
-</picture>
 
