@@ -56,8 +56,7 @@
 |---|---|---|
 | [**Briefly AI**](https://github.com/prabhattripathi9351/Briefly-AI) | LoRA fine-tuned FLAN-T5 for dialogue summarization and English→German/French translation. Live on Hugging Face Spaces. | <code>Python</code> <code>FLAN-T5</code> <code>LoRA</code> <code>Transformers</code> <code>Gradio</code> |
 | [**SentimentRAG**](https://github.com/prabhattripathi9351/SentimentRAG) | Lead-call intelligence: audio → transcript → speaker separation → multilingual sentiment → summary, plus a brochure-based RAG chatbot. | <code>Python</code> <code>WhisperX</code> <code>Diarization</code> <code>ChromaDB</code> <code>OCR</code> <code>RAG</code> |
-| [**BrandGuard AI**](https://github.com/prabhattripathi9351/BrandGuard-AI) | Brand-governance platform that checks content against approved guidelines before publishing. National Finalist, CodeNexus India 2026 (Team InCode). | <code>Next.js</code> <code>FastAPI</code> <code>RAG</code> <code>Supabase</code> <code>Tesseract OCR</code> |
-| [**VoiceGuard AI**](https://github.com/prabhattripathi9351/VoiceGuard-AI) | Detects fraud and AI-cloned voices in real time. 1st position, SIH Internal Hackathon. | <code>Python</code> <code>Deep Learning</code> <code>Audio AI</code> |
+
 
 ### 👁️ Computer Vision & Automation
 
